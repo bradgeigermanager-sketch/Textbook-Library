@@ -1,0 +1,34 @@
+version: 1
+repository: "bradgeigermanager-sketch/Textbook-Library"
+title: "STEM Textbook Library"
+description: "A provenance-aware catalogue of STEM learning resources, source editions, visual assets and reusable scientific resources."
+welcome: "Browse the resource registry, subject taxonomy, ingestion and visual-asset methods. This portal is a catalogue view, not a mirror or license grant for third-party works."
+start_here:
+  - "README.md"
+  - "docs/ARCHITECTURE.md"
+  - "docs/LICENSING.md"
+  - "docs/INGESTION.md"
+sections:
+  - title: "Architecture, licensing and ingestion"
+    include:
+      - "docs/**"
+  - title: "Resource and taxonomy registries"
+    include:
+      - "registry/**"
+  - title: "Validation and tooling"
+    include:
+      - "schemas/**"
+      - "scripts/**"
+      - "tests/**"
+exclude:
+  - "downloads/**"
+  - "private/**"
+  - "**/private/**"
+  - "**/*.pdf"
+  - "**/*.epub"
+  - "**/*.docx"
+  - "**/*.pptx"
+  - "**/*.xlsx"
+  - "**/.env*"
+  - "**/*secret*"
+  - "**/*credential*"
